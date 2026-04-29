@@ -1,0 +1,77 @@
+Create a visually stunning, modern, and fully responsive personal portfolio website using clean HTML, CSS, and minimal JavaScript.
+
+Goal:
+The website should look like a premium, real-world portfolio that can impress recruiters and clients.
+
+About Me:
+My name is [Your Name].
+I am a [student / developer / designer / AI enthusiast / etc.].
+I am passionate about [your interests].
+My goal is to become a [your dream role].
+
+Sections to Include:
+
+1. Hero Section:
+
+* Display my name prominently
+* Add a short tagline: [Your Tagline]
+* Include a circular profile image
+* Add a strong call-to-action button (e.g., “View My Work”)
+* Add subtle animations (fade-in, slide, or typing effect)
+
+2. About Me:
+
+* Include a profile photo
+* Write a short, engaging bio based on my details
+* Highlight my personality (creative / professional / energetic)
+
+3. Skills:
+
+* Show my skills visually (icons, progress bars, or cards)
+* Skills: [List your skills]
+
+4. Projects:
+
+* Display at least 2–3 projects
+* Each project should have:
+
+  * Title
+  * Short description
+  * Visual card layout with hover effects
+* Projects:
+
+  * [Project 1]
+  * [Project 2]
+  * [Project 3]
+
+5. Contact Section:
+
+* Include my email: [Your Email]
+* Add social links: [LinkedIn / GitHub / Instagram]
+* Include a simple contact form UI
+
+ Profile Image:
+
+* Use my uploaded image if available
+* If not available, generate a modern avatar illustration
+* Style: circular image with border or glow effect
+* Add a subtle hover animation (zoom or shadow)
+
+ Design & Vibe:
+
+* Theme: [dark / light / neon / glassmorphism / minimal / futuristic]
+* Use a modern color palette
+* Clean typography with professional font combinations
+* Smooth scrolling and transitions
+* Add micro-interactions (hover effects, button animations)
+
+Extra Enhancements:
+
+* Add smooth scroll navigation
+* Include a sticky navbar
+* Add section reveal animations on scroll
+* Make the hero section visually impressive
+* Ensure mobile responsiveness
+
+⚡ Final Instruction:
+Make the design unique, visually appealing, and not generic. It should feel like a high-quality personal brand website.
